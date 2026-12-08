@@ -3,7 +3,7 @@ layout: default
 title: Frederick Wentzien - Boeing Analysis
 permalink: /4300/
 ---
-#Analysis of the Boeing 737 
+# Analysis of the Boeing 737 
 
 The boeing 737 incident was one of the prime engineering exampled of how the “swiss cheese” effect can ultimately result in catastrophe and impact real people lives. This incident shows how multiple layers of engineering ambiguity and a lack of ethics resulted in the loss of 347 human lives. As a brief introduction the Boeing 737 incident occured due the company hiding the introduction of the MCAS system into their new line of airplanes in order to reduce the amount of training that pilots needed. This lack of training and removal of any mention of this system from the manuals resulted in pilots being unprepared and uneducated in how the system would respond when mechanical failure occurred and ultimately they were not able to appropriately respond to a casualty the occurred during two of the flight, that resulted in the planes crashing. What this incident shows is how when a mistake or an ethically ambiguous decision is unquestioned at multiple levels then those mistakes can continue to align until eventual catastrophe occurs. This highlights the need to have ethical engineers that are willing to speak up when they see something immoral occur and not be influenced by timelines or monetary incentives to cut corners and reduce cost at the price of safety.
 
@@ -28,6 +28,8 @@ Bibliography
 
 PBS FRONTLINE. (2025). Boeing’s fatal flaw: A comprehensive report on the 737 MAX Crisis.
 
-USDOT OIG. (2020). Timeline of activities leading to the certification of the Boeing 737 MAX 8 aircraft and actions taken after the october 2018 lion air accident.
+USDOT OIG. (2020). Timeline of activities leading to the certification fo the Boeing 737 MAX 8 aircraft and actions taken after the october 2018 lion ari accident.
+
+
 ---
 
