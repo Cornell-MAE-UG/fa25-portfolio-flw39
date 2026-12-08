@@ -16,6 +16,8 @@ permalink: /projects/
 
 [Mechatronics Final Project]({{ "/robotics-comp/" | relative_url}})
 
+[Boeing 737 Incident Analysis]({{ "/4300/" | relative_url}})
+
 <div class="gallery-container">
 <div class="project-gallery">
     {% for project in site.projects %}
