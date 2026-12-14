@@ -18,6 +18,8 @@ permalink: /projects/
 
 [Boeing 737 Incident Analysis]({{ "/4300/" | relative_url}})
 
+[4272 Blade Design]({{ "/BladeDesign/" | relative_url}})
+
 <div class="gallery-container">
 <div class="project-gallery">
     {% for project in site.projects %}
