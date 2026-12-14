@@ -11,7 +11,6 @@ In order to experimentally test our blade design we utalized a wind a tunnel, se
 
 My individual contribution to this project involved working on determining the initial chord and pitch distributions. This involved using blade theory and matlab code to iteriatively find the pitch and chord for our desired angle of attack at multiple points along the blade. I contributed to blade testing, ensuring that our operations did not surpass the capabilities of our equipment. As well, I contributed to analysing the operational versatility of our blade design through using the power coefficient over multiple wind speeds, at the same rotational rate. 
 
-![Blade CAD Model](assets/blade-cad.png)
-
+<img src="assets/blade-cad.png" width="500">
 ---
 
